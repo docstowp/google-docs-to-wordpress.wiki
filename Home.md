@@ -1,6 +1,6 @@
 # How to Convert Google Docs to WordPress
 
-This page explains how to convert Google Docs to WordPress in an SEO optimized way using the **Docs to WP Pro** addon. 
+This page explains how to convert Google Docs to WordPress using the **Docs to WP Pro** addon. 
 
 Follow the steps below to convert Google Docs to WordPress
 
