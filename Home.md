@@ -10,7 +10,7 @@ Follow the steps below to convert Google Docs to WordPress
 
 3. Click the **Push to WordPress** button
 
-4. Google Docs content will be pushed to WordPress, including images. 
+4. Google Docs content will be pushed to WordPress, including images 
 
 
 ## How to Configure sites in Docs to WP pro
@@ -49,5 +49,5 @@ Follow the steps below to convert Google Docs to WordPress
 
   b. **SEO Plugin** - Select your SEO plugin used on your site: *RankMath* or *Yoast*. This will help update the *Focus Keyword* and *Meta Description* in WordPress, ensuring consistency in your data. If you later want to update the post from Google Docs, the focus keyword and meta description information are already available there.
 
-
+7. **Default Categories and Tags** - Select the `Categories` and `Tags` the needs to be enabled by default for your posts. You can also select different categories, and tags in the publish window while publishing each post.  
  
