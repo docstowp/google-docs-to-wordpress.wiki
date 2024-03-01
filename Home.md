@@ -13,7 +13,7 @@ Follow the steps below to convert Google Docs to WordPress
 4. Google Docs content will be pushed to WordPress, including images 
 
 
-## How to Configure sites in Docs to WP pro
+## 1. How to Configure sites in Docs to WP pro
 
 1. Click the `configure` option on the top left to open the configure window.
 
@@ -52,3 +52,6 @@ Follow the steps below to convert Google Docs to WordPress
 7. **Default Categories and Tags** - Select the `Categories` and `Tags` the needs to be enabled by default for your posts. You can also select different categories, and tags in the publish window while publishing each post.  
  
 Click `Save` to save the configuration. 
+
+## 2. How to use the options available in the *Push to WordPress* window
+
