@@ -55,3 +55,4 @@ Click `Save` to save the configuration.
 
 ## 2. How to use the options available in the *Push to WordPress* window
 
+<iframe src="https://docs.google.com/document/d/e/2PACX-1vQ0FocIRYTiKs206lRGyL-bQ-gdGuGBgGCC0k8GQ_VCHxwUH3nmFcsI7arZtZk_Hi1GUdhWBXeSwnCh/pub?embedded=true"></iframe>
