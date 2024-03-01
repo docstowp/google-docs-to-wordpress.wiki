@@ -39,15 +39,16 @@ Follow the steps below to convert Google Docs to WordPress
 
 5. **Image Settings** - There are two image settings.
 
-  a. **Use first image as featured image** - Enable this option to use the first image available in Google Docs as the featured image for your WordPress posts.
+   a. **Use first image as featured image** - Enable this option to use the first image available in Google Docs as the featured image for your WordPress posts.
 
-  b. **Compress large images** - Enable this option to compress the images before uploading them to your WordPress media library. Google Docs already compresses the images with the best suitable compression ratio. If your images are still larger in size, you can enable this option.
+   b. **Compress large images** - Enable this option to compress the images before uploading them to your WordPress media library. Google Docs already compresses the images with the best suitable compression ratio. If your images are still larger in size, you can enable this option.
 
 6. **Other Settings**
 
-  a. **Enable Accessibility Checks** - Enable this option to check your content for accessibility before pushing it to WordPress. For example, missing titles, incorrect heading levels, and missing image alt texts. Even if this is not enabled, you can check the suggestions when you perform the SEO check independently before publishing. This option prevents publishing the post to WordPress when these checks are not passed.
+   a. **Enable Accessibility Checks** - Enable this option to check your content for accessibility before pushing it to WordPress. For example, missing titles, incorrect heading levels, and missing image alt texts. Even if this is not enabled, you can check the suggestions when you perform the SEO check independently before publishing. This option prevents publishing the post to WordPress when these checks are not passed.
 
-  b. **SEO Plugin** - Select your SEO plugin used on your site: *RankMath* or *Yoast*. This will help update the *Focus Keyword* and *Meta Description* in WordPress, ensuring consistency in your data. If you later want to update the post from Google Docs, the focus keyword and meta description information are already available there.
+   b. **SEO Plugin** - Select your SEO plugin used on your site: *RankMath* or *Yoast*. This will help update the *Focus Keyword* and *Meta Description* in WordPress, ensuring consistency in your data. If you later want to update the post from Google Docs, the focus keyword and meta description information are already available there.
 
 7. **Default Categories and Tags** - Select the `Categories` and `Tags` the needs to be enabled by default for your posts. You can also select different categories, and tags in the publish window while publishing each post.  
  
+Click `Save` to save the configuration. 
