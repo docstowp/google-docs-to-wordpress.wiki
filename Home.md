@@ -53,5 +53,4 @@ Follow the steps below to convert Google Docs to WordPress
  
 Click `Save` to save the configuration. 
 
-## 2. How to use the options available in the *Push to WordPress* window
-
+Now, you can use the publish window to publish the Google Docs to your WordPress sites. 
